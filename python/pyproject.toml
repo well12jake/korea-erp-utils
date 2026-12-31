@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "korea-erp-utils"
+version = "0.1.0"
+description = "Zero-dependency South Korea ERP compliance helpers: NTS BRN validator, Hometax e-Tax deadline, MFDS UDI GS1-128 parser, and statutory severance estimator."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Anyeong Soft", email = "contact@anyeong-soft.com"}]
+keywords = ["korea", "erp", "hometax", "etax", "mfds", "udi", "gs1-128", "brn", "severance", "netsuite", "odoo", "sap"]
+
+[project.urls]
+Homepage = "https://en.anyeong-soft.com/integrations/"
+Documentation = "https://en.anyeong-soft.com/datasets/korea-erp-pricing-2026"
