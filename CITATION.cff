@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you cite this pricing benchmark dataset in reports, RFPs, or research, please cite it as below."
+title: "South Korea Custom ERP, Barcode WMS & Automation Quote Benchmarks (2025-2026, n=79)"
+version: "2026.12"
+date-released: "2026-12-31"
+license: "CC-BY-4.0"
+authors:
+  - name: "Anyeong Soft"
+    city: "Incheon"
+    country: "KR"
+    email: "contact@anyeong-soft.com"
+url: "https://en.anyeong-soft.com/datasets/korea-erp-pricing-2026"
+keywords:
+  - south-korea
+  - custom-erp
+  - barcode-wms
+  - software-pricing-benchmark
+  - hometax-integration
