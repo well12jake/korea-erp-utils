@@ -1,0 +1,21 @@
+{
+  "name": "korea-erp-utils",
+  "version": "0.1.0",
+  "description": "Zero-dependency South Korea ERP helpers: NTS BRN checksum, MFDS UDI GS1-128 parser, Hometax compliance.",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "Anyeong Soft <contact@anyeong-soft.com>",
+  "homepage": "https://en.anyeong-soft.com/integrations/",
+  "keywords": [
+    "korea",
+    "hometax",
+    "brn",
+    "mfds",
+    "udi",
+    "erp",
+    "wms",
+    "netsuite",
+    "odoo",
+    "sap"
+  ]
+}
